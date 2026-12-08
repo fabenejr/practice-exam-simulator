@@ -107,14 +107,16 @@ exams are usually confidential and protected by an agreement. Keep other third-p
 
 ### Credits
 
-- [`data/ccdv-f-practice.js`](data/ccdv-f-practice.js): the 53-question *Claude Certified Developer - Foundations*
-  practice set written by **Matthew Purcell** ([LinkedIn](https://www.linkedin.com/in/purcellmatthew)),
-  bundled with his permission. Copyright remains with the author.
+- [`data/ccdv-f-practice.js`](data/ccdv-f-practice.js): the 70-question *Claude Certified Developer - Foundations*
+  practice set for the exam guide effective 7 December 2026, written by **Matthew Purcell**
+  ([LinkedIn](https://www.linkedin.com/in/purcellmatthew)) and licensed under
+  [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/). Converted from the published PDF to the
+  simulator's format (line breaks and layout only).
 - [`data/sample-bank.js`](data/sample-bank.js): original sample questions by the project contributors.
 
 ## License
 
-[MIT](LICENSE) for the code and the bundled sample bank. The Matthew Purcell practice set is © its author and is not covered by the MIT license (see Credits).
+[MIT](LICENSE) for the code and the bundled sample bank. The Matthew Purcell practice set is © its author, licensed under CC BY-NC 4.0 (non-commercial use only), and is not covered by the MIT license (see Credits).
 
 ---
 
